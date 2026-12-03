@@ -6,7 +6,7 @@ Recho 把听写放到了 Mac 菜单栏。点一下开始说，说完点停止，
 
 ## 快速下载
 
-**[下载 Recho（DMG）]()**
+**[下载 Recho（DMG）](https://github.com/liruiying728/recho/releases/download/v0.2.15/Recho_0.2.15_AppleSilicon.dmg)**
 
 适用于 Apple Silicon Mac。打开 DMG 后，把 `Recho.app` 拖进「应用程序」。
 
