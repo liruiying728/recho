@@ -2,7 +2,7 @@
 
 给 AI 交代一段需求、回一条长消息，或者记下刚冒出来的想法，直接说往往比打字快。可如果先录音，再手动转成文字、切回原来的输入框粘贴，几步下来容易打断思路。转录失败时，手头要是没有原录音，还得重新说一遍。
 
-Recho 把听写放到了 Mac 菜单栏。点一下开始说，说完点停止，文字保存后会复制到剪贴板，按 ⌘V 就能用。录音会先保存在本机，转录失败可以在历史记录里直接重试。录音和文字也可以随时回看。
+Recho 把听写放到了 Mac 菜单栏。录音时就把音频存到本机，转录完成后按 ⌘V 就能用。如果给 AI 讲完一大段需求才遇到断网，可以之后从听写记录里重试，省得把刚才的话再说一遍。
 
 ## 快速下载
 
@@ -16,6 +16,13 @@ Recho 把听写放到了 Mac 菜单栏。点一下开始说，说完点停止，
 2. 打开「设置 → 通用」，在「ChatGPT」区域点击「使用 ChatGPT 登录」。如果这台 Mac 上已有可读取的 Codex CLI 登录会话，Recho 可以直接复用。需要安装 Codex CLI 时，可从同一区域打开安装说明。
 3. 点击麦克风按钮，首次使用时允许 macOS 的麦克风权限。说完点击停止按钮，单段录音最多 5 分钟。录音中点击 × 会丢弃本段。
 4. 默认在转录文字保存后复制到剪贴板。切换到目标应用，按 ⌘V 粘贴。如果等待时复制了其他内容，可以从历史记录复制转录文字。开启自动粘贴需要授予 macOS 的「辅助功能」权限，粘贴后由你决定何时发送。
+
+## 和 GPT Voice 有什么区别？
+
+两者都复用 Codex CLI 的 ChatGPT 登录，并使用同一个转录接口。区别在于录音文件怎么处理。
+
+- [GPT Voice](https://github.com/entropyconquers/gpt-voice/blob/main/docs/PRIVACY.md) 转录成功后会清理临时录音，本机历史保留文字。部分失败可以当场重试，开始下一次录音或退出应用时会清理失败录音。
+- Recho 从录音开始就把音频存到本机，听写记录同时保留录音和文字。转录失败后，即使退出再打开，也可以用已保存的录音重试。成功的录音同样可以从记录里在 Finder 中找到。
 
 ## 账号与隐私
 
@@ -46,4 +53,4 @@ swift test
 
 ## 许可
 
-Recho 基于 [GPT Voice](https://github.com/entropyconquers/gpt-voice) 修改，保留原始作者署名与 MIT 许可。详见 [LICENSE](LICENSE) 和 [第三方声明](THIRD_PARTY_NOTICES.md)。
+Recho 基于 Vishesh Raheja 的 [GPT Voice](https://github.com/entropyconquers/gpt-voice) 修改，保留原项目的版权声明与 MIT 许可。[LICENSE](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
